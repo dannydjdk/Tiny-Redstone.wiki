@@ -4,7 +4,12 @@ Tiny redstone behaves much like regular redstone. It picks up signals from stron
 
 ### Tiny Repeater
 
-Tiny repeaters are similar to their bigger cousins. They will pick up any redstone signal received at the back and output a full (15) signal to the front with a delay. One major difference is that when you right click the tiny repeater the 4th time, a GUI will appear allowing you to increase or decrease the delay up to 100 redstone ticks (10 seconds).
+Tiny repeaters are similar to their bigger cousins. They will pick up any redstone signal received at the back and output a full (15) signal to the front with a delay
+between 1 and 4 ticks set by right clicking.
+
+### Tiny Super Repeaters
+
+Similar to Tiny Repeaters, except that when you right click, a GUI will appear allowing you to increase or decrease the delay up to 100 redstone ticks (10 seconds).
 
 ### Tiny Comparator
 
@@ -47,6 +52,9 @@ Wood buttons output for 15 redstone ticks and stone for 10 redstone ticks.
 Like their bigger counterparts, they will light up when given a redstone signal.
 The light they output is very dim. 15 lit lamps will output the max light of 15, so you can control
 exactly how much light you want your panel to output.
+
+### Tiny Buttons
+It's a lever, but tiny!
 
 ### Tiny Observers
 Work almost exactly like their big brother.
