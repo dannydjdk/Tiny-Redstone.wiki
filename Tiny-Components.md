@@ -1,4 +1,4 @@
-### Tiny Redstone Dust ![Tiny Redstone](https://media.forgecdn.net/attachments/345/698/tiny_redstone.png "Tiny Redstone")
+### Tiny Redstone Dust ![Tiny Redstone Dust](https://media.forgecdn.net/attachments/345/698/tiny_redstone.png)
 
 Tiny redstone behaves much like regular redstone. It picks up signals from strong redstone sources. Signals passed from one tiny redstone to another are decreased by 1. Unlike regular redstone, you can right click to toggle each edge of the redstone on or off. If you click directly in the middle, it will toggle all 4 directions on or off.
 
@@ -15,12 +15,12 @@ Similar to Tiny Repeaters, except that when you right click, a GUI will appear a
 
 Tiny comparators work exactly like regular comparators. They will pick up weak signals from adjacent blocks and inventory comparator outputs when placed on the edge of a panel. You can also right click them to toggle subtract mode, in which case, just like vanilla comparators, the output will be subtracted by the inputs coming in from the sides.
 
-### Tiny Redstone Torch ![Tiny Redstone Torch](https://media.forgecdn.net/attachments/345/700/tiny_redstone_torch.png "Tiny Redstone Torch")
+### Tiny Redstone Torch ![Tiny Redstone Torch](https://media.forgecdn.net/attachments/345/700/tiny_redstone_torch.png)
 
 Similar to regular redstone torches, but cuter. Tiny Redstone Torches can act as redstone power sources and as NOT gates. When placing a Tiny Redstone Torch, it will be point away from you. It will output a full redstone signal on 3 sides, and will switch off when receiving a redstone signal from the bottom side. It is not necessary to place the torch against a block to create a NOT gate.
 These torches will also output a small amount of light when lit, similar to Tiny Redstone Lamps.
 
-### Tiny Redstone Block ![Tiny Redstone Block](https://media.forgecdn.net/attachments/345/702/tiny_redstone_block.png "Tiny Redstone Block")
+### Tiny Redstone Block ![Tiny Redstone Block](https://media.forgecdn.net/attachments/345/702/tiny_redstone_block.png)
 
 Like their huge counterpart, Tiny Redstone Blocks output full redstone power in all 4 directions and can be pushed by tiny pistons.
 
