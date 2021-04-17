@@ -2,6 +2,10 @@
 
 Tiny redstone behaves much like regular redstone. It picks up signals from strong redstone sources. Signals passed from one tiny redstone to another are decreased by 1. Unlike regular redstone, you can right click to toggle each edge of the redstone on or off. If you click directly in the middle, it will toggle all 4 directions on or off.
 
+### Tiny Redstone Bridge
+
+The bridge behaves like redstone dust except signals received on one side are only output to the opposite side allowing wires to cross over each other.
+
 ### Tiny Repeater
 
 Tiny repeaters are similar to their bigger cousins. They will pick up any redstone signal received at the back and output a full (15) signal to the front with a delay
@@ -9,7 +13,7 @@ between 1 and 4 ticks set by right clicking.
 
 ### Tiny Super Repeater
 
-Similar to Tiny Repeaters, except that when you right click, a GUI will appear allowing you to increase or decrease the delay up to 100 redstone ticks (10 seconds).
+Similar to Tiny Repeaters, except that when you right click, a GUI will appear allowing you to set the delay anywhere from 0 to 100 redstone ticks (10 seconds) (maximum is configurable). This component can act as a 0 tick diode or for a long delay clock circuit.
 
 ### Tiny Comparator
 
