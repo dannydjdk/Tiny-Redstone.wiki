@@ -60,6 +60,9 @@ Like their bigger counterparts, they will light up when given a redstone signal.
 The light they output is very dim. 15 lit lamps will output the max light of 15, so you can control
 exactly how much light you want your panel to output.
 
+### Tiny Note Block
+Similar to vanilla note blocks except that instruments can be selected with a GUI by right clicking with a Redstone Wrench. Right clicking without the wrench changes the pitch. Note is played on redstone pulse to Tiny Note Block or neighboring block (quasi-connectivity). The One Probe and WAILA will display the instrument and note.
+
 ### Tiny Observer
 Work almost exactly like their big brother.
 Outputs a pulse to the back whenever a change is detected in the cell or block in front of it.
