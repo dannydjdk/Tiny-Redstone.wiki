@@ -11,8 +11,6 @@ This applies to information displayed in The One Probe and Hwyla about individua
 
 ## Server Configs
 
-There are currently 2 configurable options available:
-
 ### Torch Lighting (torch_light)
 
 Set this to "true" if you want redstone torches to output light similarly to how Tiny Redstone Lamps do. The default is false.
