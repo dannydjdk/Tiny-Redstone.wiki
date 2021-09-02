@@ -5,6 +5,7 @@ To follow these instructions, you do need to know how to create a Minecraft mod.
 ## Including Tiny Redstone in your project.
 
 Tiny Redstone is published to a maven repository located at http://files.dannyandson.com/repo. To make the Tiny Redstone API available to your project, include the following block of code within the repositories{} block of your build.gradle:
+
  `
     maven { // Tiny Redstone
         name 'dannyandson maven'
@@ -15,8 +16,11 @@ Tiny Redstone is published to a maven repository located at http://files.dannyan
         }
     }
 `
+
 Within the dependencies{} block of your build.gradle, include the following
+
 `implementation fg.deobf("com.dannyandson.tinyredstone:Tiny-Redstone-1.17:1.17.1-2.2.1")`
+
 Replace 1.17 portion of "Tiny-Redstone-1.17" with the appropriate Minecraft version and "1.17.1-2.2.1" with the appropriate version of Tiny Redstone.
 
 ## Adding a component
