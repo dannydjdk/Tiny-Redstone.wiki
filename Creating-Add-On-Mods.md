@@ -8,12 +8,19 @@ Tiny Redstone is published to a maven repository located at http://files.dannyan
 
  `
     maven { // Tiny Redstone
+
         name 'dannyandson maven'
+
         url "http://files.dannyandson.com/repo"
+
         allowInsecureProtocol = true
+
         content {
+
             includeGroup "com.dannyandson.tinyredstone"
+
         }
+
     }
 `
 
