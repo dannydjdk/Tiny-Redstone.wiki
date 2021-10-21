@@ -1,3 +1,9 @@
+## In-Game Documentation
+
+All components are documented in-game. Simply hover over the items in your inventory or in JEI and press the shift button. But, if you're looking for a fun and interesting read, or you'd rather see the details in black and white, continue reading.
+
+##Component List
+
 ### Tiny Redstone Dust ![Tiny Redstone Dust](https://media.forgecdn.net/attachments/345/698/tiny_redstone.png)
 
 Tiny redstone behaves much like regular redstone. It picks up signals from strong redstone sources. Signals passed from one tiny redstone to another are decreased by 1. Unlike regular redstone, you can right click to toggle each edge of the redstone on or off. If you click directly in the middle, it will toggle all 4 directions on or off.
