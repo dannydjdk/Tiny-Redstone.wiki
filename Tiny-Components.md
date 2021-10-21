@@ -2,7 +2,7 @@
 
 All components are documented in-game. Simply hover over the items in your inventory or in JEI and press the shift button. But, if you're looking for a fun and interesting read, or you'd rather see the details in black and white, continue reading.
 
-##Component List
+## Component List
 
 ### Tiny Redstone Dust ![Tiny Redstone Dust](https://media.forgecdn.net/attachments/345/698/tiny_redstone.png)
 
