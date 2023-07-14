@@ -20,7 +20,7 @@ Within the dependencies{} block of your build.gradle, include the following
 
 `implementation fg.deobf("curse.maven:tiny-redstone-453746:_4593836_")`
 
-where _4593836_ is the file id for the specific version you want to include from curseforge. (_4593836_ happens to be Tiny Redstone 1.20-5.0.1.) You can get this by going to the file page on curseforge and looking for the Curse Maven Snippet.
+where _4593836_ is the file id for the specific version you want to include from curseforge. (_4593836_ happens to be Tiny Redstone 1.20-5.0.1.) You can get this by going to the Files tab on curseforge for Tiny Redstone (https://www.curseforge.com/minecraft/mc-mods/tiny-redstone/files). Click on the version you want, then look for the Curse Maven Snippet.
 
 ## Adding a component
 
