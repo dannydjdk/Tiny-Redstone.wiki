@@ -4,7 +4,7 @@ To follow these instructions, you do need to know how to create a Minecraft mod.
 
 ## Including Tiny Redstone in your project.
 
-To make the Tiny Redstone API available to your project (or any other Curseforge mod), I recommend using Curse Maven. Include the following block of code within the repositories{} block of your build.gradle:
+To make the Tiny Redstone API available to your project (or any other Curseforge mod), I recommend using [Curse Maven](https://cursemaven.com). Include the following block of code within the repositories{} block of your build.gradle:
 
  `
 
