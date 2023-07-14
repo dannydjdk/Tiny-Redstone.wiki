@@ -36,7 +36,7 @@ Each component needs a class that implements the IPanelCell interface (also in t
 
 To let Tiny Redstone know about your item and component class, from within the FMLCommonSetupEvent, you must call the TinyRedstone.registerPanelCell class (package com.dannyandson.tinyredstone) with your component class and registered Item object.
 
-For examples, see https://github.com/dannydjdk/Tiny-Gates/blob/master/src/main/java/com/dannyandson/tinygates/setup/Registration.java
+For examples, see https://github.com/dannydjdk/Tiny-Gates/blob/1.20/src/main/java/com/dannyandson/tinygates/setup/RegistrationTinyRedstone.java
 
 The items are registered in the usual way, and the registerpanelcells() class, which is called from within the FMLCommonSetupEvent, registers all the items and IPanelCell classes with Tiny Redstone.
 
