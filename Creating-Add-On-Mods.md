@@ -18,9 +18,14 @@ To make the Tiny Redstone API available to your project (or any other Curseforge
 
 Within the dependencies{} block of your build.gradle, include the following
 
-`implementation fg.deobf("curse.maven:tiny-redstone-453746:_4593836_")`
+`implementation fg.deobf("curse.maven:tiny-redstone-453746:xxxxxxx")`
 
-where _4593836_ is the file id for the specific version you want to include from curseforge. (_4593836_ happens to be Tiny Redstone 1.20-5.0.1.) You can get this by going to the Files tab on curseforge for Tiny Redstone (https://www.curseforge.com/minecraft/mc-mods/tiny-redstone/files). Click on the version you want, then look for the Curse Maven Snippet.
+where xxxxxxx is the file id for the specific version you want to include from CurseForge. You can get this by going to the Files tab on curseforge for Tiny Redstone (https://www.curseforge.com/minecraft/mc-mods/tiny-redstone/files). Click on the version you want, then look for the Curse Maven Snippet.
+
+For example, _4593836_ is the file id for Tiny Redstone 1.20-5.0.1, so the code would look like this:
+
+`implementation fg.deobf("curse.maven:tiny-redstone-453746:4593836")`
+
 
 ## Adding a component
 
@@ -30,7 +35,7 @@ A component requires an Item which you will need to register in the usual way. I
 
 ### Create the component's class
 
-Each component needs a class that implements the IPanelCell interface (also in the com.dannyandson.tinyredstone.api package). This interface is documented with JavaDocs and should be straightforward. The render method may benefit from further discussion: coming soon.
+Each component needs a class that implements the IPanelCell interface (also in the com.dannyandson.tinyredstone.api package). This interface is documented with JavaDocs and should be straightforward. The render method may benefit from further discussion which I hope to include here soon. In the meantime, you can see examples in Tiny Redstone code (https://github.com/dannydjdk/Tiny-Redstone/tree/1.20/src/main/java/com/dannyandson/tinyredstone/blocks/panelcells). McJty also has some helpful tutorials on BlockEntity Rendering.
 
 ### Register your component
 
