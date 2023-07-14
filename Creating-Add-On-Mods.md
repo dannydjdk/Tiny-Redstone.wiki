@@ -4,33 +4,23 @@ To follow these instructions, you do need to know how to create a Minecraft mod.
 
 ## Including Tiny Redstone in your project.
 
-Tiny Redstone is published to a maven repository located at http://files.dannyandson.com/repo. To make the Tiny Redstone API available to your project, include the following block of code within the repositories{} block of your build.gradle:
+To make the Tiny Redstone API available to your project (or any other Curseforge mod), I recommend using Curse Maven. Include the following block of code within the repositories{} block of your build.gradle:
 
  `
 
-    maven { // Tiny Redstone
-
-        name 'dannyandson maven'
-
-        url "http://files.dannyandson.com/repo"
-
-        allowInsecureProtocol = true
-
+    maven {
+        url "https://cursemaven.com"
         content {
-
-            includeGroup "com.dannyandson.tinyredstone"
-
+            includeGroup "curse.maven"
         }
-
     }
-
 `
 
 Within the dependencies{} block of your build.gradle, include the following
 
-`implementation fg.deobf("com.dannyandson.tinyredstone:Tiny-Redstone-1.17:1.17.1-2.2.1")`
+`implementation fg.deobf("curse.maven:tiny-redstone-453746:_4593836_")`
 
-Replace 1.17 portion of "Tiny-Redstone-1.17" with the appropriate Minecraft version and "1.17.1-2.2.1" with the appropriate version of Tiny Redstone.
+where _4593836_ is the file id for the specific version you want to include from curseforge. (_4593836_ happens to be Tiny Redstone 1.20-5.0.1.) You can get this by going to the file page on curseforge and looking for the Curse Maven Snippet.
 
 ## Adding a component
 
