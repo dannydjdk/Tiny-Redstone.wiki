@@ -29,7 +29,8 @@ Super Repeaters can be set to 0 tick delay, allowing very long lines of tiny red
 
 #### A note about config files
 
-In 1.16.*, server side configs are stored inside the world file in a folder called serverConfig.
+From Minecraft 1.16.* to 1.20.*, server side configs were stored inside the world file in a folder called serverConfig.
 You will not find this config file until you create a world.
 If you want your config changes to apply to all worlds in a pack, you need to copy it from the
 world/serverConfig folder to the defaultconfigs folder at the Minecraft instance root.
+From 1.21.* on, server configs have returned to the root config folder, and the serverConfig folder within the world is now just use to override pack server configs for a world.
